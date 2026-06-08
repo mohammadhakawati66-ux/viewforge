@@ -1,0 +1,13 @@
+{
+  "name": "30ai-net",
+  "version": "1.0.0",
+  "description": "30ai.net — Free Video View Booster for YouTube, Facebook & Instagram",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2"
+  }
+}
